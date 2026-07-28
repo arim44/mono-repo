@@ -16,7 +16,7 @@ export default function Home() {
           priority
         />
         <div className={styles.intro}>
-          <h3>Next.js 앱서비스 단독 배포-staging</h3>
+          <h3>Next.js 앱서비스 모노레포 배포</h3>
           <ol>
             <li>API_URL: {apiUrl}</li>
             <li>BLOB_URL: {blobUrl}</li>
